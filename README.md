@@ -1,5 +1,11 @@
 ﻿# Team corebuild-se
 
+- **Course:** BSCS 3213L — Software Engineering Laboratory
+- **Section:** 9413-AY226
+- **Repository:** https://github.com/corebuild-se/se-project
+- **Project Board:** https://github.com/orgs/corebuild-se/projects/1
+- **Documents:** [Team Roster](TEAM.md) | [Process & Risk Review](PROCESS.md) | [User Interviews](INTERVIEW.md) | [AI Usage Log](AI_LOG.md)
+
 ## Working Agreement
 - **Sprint 1 Product Owner:** Charles Castillo (@charlescastillo552)
 - **Sprint 1 Scrum Master:** Samuel Angelo Arnaiz (@Sam-p2)
@@ -31,6 +37,7 @@
 
 3. **What will your Scrum Master do if a task is stuck in In Progress for too long?**
    If a task stays in In Progress for more than two days without updates, the Scrum Master (Samuel) will message the assigned member to ask what is blocking them. Together, they will either split the task into smaller steps, pair up to debug the problem, or ask the instructor for guidance during lab hours.
+
 
 
 
