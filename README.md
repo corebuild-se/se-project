@@ -1,4 +1,4 @@
-﻿# Team CoreBuild — se-project
+﻿# Team corebuild-se — se-project
 
 ## Working Agreement
 - **Sprint 1 Product Owner:** Charles Castillo (@charlescastillo552)
@@ -31,5 +31,6 @@
 
 3. **What will your Scrum Master do if a task is stuck in In Progress for too long?**
    If a task stays in In Progress for more than two days without updates, the Scrum Master (Samuel) will message the assigned member to ask what is blocking them. Together, they will either split the task into smaller steps, pair up to debug the problem, or ask the instructor for guidance during lab hours.
+
 
 
