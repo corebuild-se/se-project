@@ -9,7 +9,7 @@
 ## Working Agreement
 - **Sprint 1 Product Owner:** Charles Castillo (@charlescastillo552)
 - **Sprint 1 Scrum Master:** Samuel Angelo Arnaiz (@Sam-p2)
-- **Developers:** Charles Castillo, Samuel Angelo Arnaiz, Josh Aron Kalambakal, John Willford Fuaso
+- **Developers:** Charles Castillo, Samuel Angelo Arnaiz, Josh Aron Kalambakal, Sander Eric Seblario
 
 | Question | Our Agreement |
 | :--- | :--- |
