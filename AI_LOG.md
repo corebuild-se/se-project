@@ -2,7 +2,7 @@
 
 ## Lab 2 - Project Risk Brainstorming and Process Setup
 - **Date:** 2026-12-12
-- **Members Involved:** Charles Castillo, Samuel Angelo Arnaiz, Josh Aron Kalambakal, Sander Eric Seblario
+- **Members Involved:** Charles Castillo, Samuel Angelo Arnaiz, Josh Aron Kalambakal, Kyle Chris Zapanta
 - **AI Tool Used:** Google Gemini
 - **Task / Purpose:** Brainstormed 8 project risks for both Idea 1 (CCS Computer Lab Seat Reservation Board) and Idea 2 (CCS Lab Equipment Borrowing Tracker) for Part 7, and structured our Markdown templates.
 - **Prompt Summary:** Provided the Problem, Users, and Main features for both project ideas and asked for the 8 biggest technical, people, schedule, and legal/privacy risks for a student team building the app in one semester.
