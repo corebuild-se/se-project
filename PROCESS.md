@@ -1,5 +1,7 @@
 ﻿# Our Process
 
+This document summarizes the process decision. The exact Week 3 planning artifacts are [CHARTER.md](CHARTER.md), [ESTIMATES.md](ESTIMATES.md), [RISKS.md](RISKS.md), and [SPRINT1.md](SPRINT1.md).
+
 ## Choosing a process
 
 | Question | Idea 1: CCS Computer Lab Seat Reservation Board | Idea 2: CCS Lab Equipment Borrowing Tracker |

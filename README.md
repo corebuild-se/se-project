@@ -4,7 +4,7 @@
 - **Section:** 9413-AY226
 - **Repository:** https://github.com/corebuild-se/se-project
 - **Project Board:** https://github.com/orgs/corebuild-se/projects/1
-- **Documents:** [Team Roster](TEAM.md) | [Process & Risk Review](PROCESS.md) | [User Interviews](INTERVIEW.md) | [AI Usage Log](AI_LOG.md)
+- **Documents:** [Charter](CHARTER.md) | [Team Roster](TEAM.md) | [Process](PROCESS.md) | [Estimates](ESTIMATES.md) | [Risks](RISKS.md) | [Sprint 1](SPRINT1.md) | [User Interviews](INTERVIEW.md) | [AI Usage Log](AI_LOG.md)
 
 ## Project Charter
 
