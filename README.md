@@ -6,6 +6,21 @@
 - **Project Board:** https://github.com/orgs/corebuild-se/projects/1
 - **Documents:** [Team Roster](TEAM.md) | [Process & Risk Review](PROCESS.md) | [User Interviews](INTERVIEW.md) | [AI Usage Log](AI_LOG.md)
 
+## Project Charter
+
+### Vision
+Build a simple CCS Lab Equipment Borrowing Tracker that helps lab assistants and students view equipment availability and record borrow and return transactions quickly and accurately.
+
+### Sprint 1 Goal
+Deliver a usable first increment covering the equipment catalog and the borrow/return workflow.
+
+### Sprint 1 Success Criteria
+- A lab assistant or student can view equipment by name and availability status.
+- A lab assistant or authorized user can record an equipment borrowing transaction.
+- A lab assistant or authorized user can mark borrowed equipment as returned.
+- The public demo uses dummy data only; real names and student numbers are not committed to the repository.
+- Every Sprint 1 issue has an assignee, estimate, acceptance criteria, and status on the project board.
+
 ## Working Agreement
 - **Sprint 1 Product Owner:** Charles Castillo (@charlescastillo552)
 - **Sprint 1 Scrum Master:** Samuel Angelo Arnaiz (@Sam-p2)

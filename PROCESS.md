@@ -19,6 +19,24 @@
 - **Sprint 1:** December 18, 2026 – December 31, 2026
 - **Sprint 2:** January 4, 2027 – January 17, 2027
 
+## Sprint 1 Product Backlog
+
+| Epic | Product backlog item | Acceptance criteria | Owner | Initial points |
+| :--- | :--- | :--- | :--- | :--- |
+| Equipment catalog | Display lab equipment and availability status | Equipment name, category, and status are visible; users can distinguish Available and Borrowed items; no real personal data is shown | TBD | TBD |
+| Borrow workflow | Record an equipment borrowing transaction | A borrow action records the item, borrower, borrow date, and status; duplicate active borrows for the same item are prevented | TBD | TBD |
+| Return workflow | Mark borrowed equipment as returned | A return action updates the item's status and return date; an already-returned item cannot be returned twice | TBD | TBD |
+| Privacy | Protect personal data in the public repository | The demo uses dummy records only; names and student numbers are masked or excluded; no secrets or `.env` values are committed | TBD | TBD |
+| Sprint evidence | Demonstrate Sprint 1 monitoring | The project board shows backlog, active work, review, and done states; assignments and progress updates are attributable to the active members | TBD | TBD |
+
+### Sprint 1 Scope
+
+The sprint is limited to the three core workflows: view the equipment catalog, record a borrow, and record a return. Barcode scanning, penalties, login, payment, and full reporting are excluded until later sprints.
+
+### Sprint 1 Goal and Completion Rule
+
+The sprint is complete when the catalog and the core borrow/return actions work end to end with dummy data, and the work is reviewed and recorded on the GitHub project board. Story-point estimates and owners must be finalized by the Product Owner and Scrum Master during backlog refinement.
+
 ## Risk review
 
 ### Idea 1: CCS Computer Lab Seat Reservation Board
