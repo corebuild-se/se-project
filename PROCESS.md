@@ -23,11 +23,13 @@
 
 | Epic | Product backlog item | Acceptance criteria | Owner | Initial points |
 | :--- | :--- | :--- | :--- | :--- |
-| Equipment catalog | Display lab equipment and availability status | Equipment name, category, and status are visible; users can distinguish Available and Borrowed items; no real personal data is shown | TBD | TBD |
-| Borrow workflow | Record an equipment borrowing transaction | A borrow action records the item, borrower, borrow date, and status; duplicate active borrows for the same item are prevented | TBD | TBD |
-| Return workflow | Mark borrowed equipment as returned | A return action updates the item's status and return date; an already-returned item cannot be returned twice | TBD | TBD |
-| Privacy | Protect personal data in the public repository | The demo uses dummy records only; names and student numbers are masked or excluded; no secrets or `.env` values are committed | TBD | TBD |
-| Sprint evidence | Demonstrate Sprint 1 monitoring | The project board shows backlog, active work, review, and done states; assignments and progress updates are attributable to the active members | TBD | TBD |
+| Equipment catalog | Display lab equipment and availability status | Equipment name, category, and status are visible; users can distinguish Available and Borrowed items; no real personal data is shown | TBD - GitHub issue | 3 |
+| Borrow workflow | Record an equipment borrowing transaction | A borrow action records the item, borrower, borrow date, and status; duplicate active borrows for the same item are prevented | TBD - GitHub issue | 5 |
+| Return workflow | Mark borrowed equipment as returned | A return action updates the item's status and return date; an already-returned item cannot be returned twice | TBD - GitHub issue | 3 |
+| Privacy | Protect personal data in the public repository | The demo uses dummy records only; names and student numbers are masked or excluded; no secrets or `.env` values are committed | TBD - GitHub issue | 2 |
+| Sprint evidence | Demonstrate Sprint 1 monitoring | The project board shows backlog, active work, review, and done states; assignments and progress updates are attributable to the active members | Samuel Angelo Arnaiz | 2 |
+
+**Estimation rationale:** 3 points represents a focused catalog or return view, 5 points represents the more complex borrow workflow with validation, and 2 points represents a small documentation or privacy-hardening task. Estimates use relative complexity and remain adjustable during backlog refinement.
 
 ### Sprint 1 Scope
 
@@ -36,6 +38,18 @@ The sprint is limited to the three core workflows: view the equipment catalog, r
 ### Sprint 1 Goal and Completion Rule
 
 The sprint is complete when the catalog and the core borrow/return actions work end to end with dummy data, and the work is reviewed and recorded on the GitHub project board. Story-point estimates and owners must be finalized by the Product Owner and Scrum Master during backlog refinement.
+
+### Sprint 1 Schedule and Progress Monitoring
+
+| Date | Ceremony or monitoring activity | Expected evidence |
+| :--- | :--- | :--- |
+| December 18, 2026 | Sprint 1 kickoff and backlog refinement | Sprint goal, backlog estimates, and owner assignments confirmed |
+| December 21, 2026 | First progress check | Board status, active items, and blockers reviewed |
+| December 24, 2026 | Mid-sprint checkpoint | At-risk work split or reassigned; privacy checks confirmed |
+| December 28, 2026 | Review readiness check | Acceptance criteria and implementation evidence verified |
+| December 31, 2026 | Sprint review and retrospective | Done items, demo evidence, open risks, and improvement notes recorded |
+
+The Scrum Master will review the GitHub project board at each checkpoint. A task with no update for more than two days is marked as blocked in the team discussion and the assigned member is contacted. Work-in-progress should remain limited to one active task per member. The board should use Backlog, In Progress, Review, and Done states, with issue links and assignee names as evidence.
 
 ## Risk review
 
@@ -71,7 +85,12 @@ The sprint is complete when the catalog and the core borrow/return actions work 
 
 - **Risk the AI missed:** Inconsistent item naming (e.g., typing "HDMI" vs "HDMI Cable 1") making it hard to count available equipment accurately.
 - **Top 3 Risks & How We Will Reduce Them:**
-  1. **Risk:** Privacy exposure of borrower personal data (RA 10173) | **Fix:** Get explicit permission before displaying borrower names, hide student numbers from public views, include a data privacy consent checkbox, and keep real user records out of GitHub.
-  2. **Risk:** Slow data entry causing lab assistants to abandon the app | **Fix:** Use pre-filled dropdown menus for equipment items and a one-click "Mark Returned" button.
-  3. **Risk:** Data loss on free-tier hosting | **Fix:** Use a persistent hosted database and export weekly CSV backups during testing.
+
+| Risk | Owner | Status | Monitoring action |
+| :--- | :--- | :--- | :--- |
+| Privacy exposure of borrower personal data (RA 10173) | Samuel Angelo Arnaiz | Open | Review public files for names, student numbers, secrets, and `.env` files at each checkpoint |
+| Slow data entry causing lab assistants to abandon the app | Charles Castillo | Open | Verify dropdown and one-click return workflows during the Sprint 1 review |
+| Data loss on free-tier hosting | TBD - GitHub issue | Open | Confirm persistent storage and weekly backup evidence before the demo |
+
+**Sprint risk review rule:** The owner checks the risk at least once per progress checkpoint. Open risks remain visible until evidence confirms that the mitigation has been implemented and reviewed.
 
