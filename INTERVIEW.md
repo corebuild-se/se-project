@@ -5,9 +5,9 @@
 **Evidence status:** The participant list and questions below are a planning record. Completed interview answers and evidence-based requirement findings must be added only after the interviews are actually conducted and verified.
 
 ## Target Users to Interview (3 real users)
-1. **Name:** Floyd Chavez | **Role / Year Level:** BSCS-DS 3rd Year Student | **Permission Confirmed?:** Yes (via chat) | **Planned Interview Date:** December 15, 2026
-2. **Name:** Jam Macy Marquez | **Role / Year Level:** BSCS-DS 3rd Year Student | **Permission Confirmed?:** Yes (via chat) | **Planned Interview Date:** December 15, 2026
-3. **Name:** Kyle Zapanta | **Role / Year Level:** BSCS-DS 3rd Year Student | **Permission Confirmed?:** Yes (via chat) | **Planned Interview Date:** December 15, 2026
+1. **Name:** Floyd Chavez | **Role / Year Level:** BSCS-DS 3rd Year Student | **Permission Confirmed?:** Yes (via chat) | **Planned Interview Date:** January 2027 (exact date pending school schedules)
+2. **Name:** Jam Macy Marquez | **Role / Year Level:** BSCS-DS 3rd Year Student | **Permission Confirmed?:** Yes (via chat) | **Planned Interview Date:** January 2027 (exact date pending school schedules)
+3. **Name:** Kyle Zapanta | **Role / Year Level:** BSCS-DS 3rd Year Student | **Permission Confirmed?:** Yes (via chat) | **Planned Interview Date:** January 2027 (exact date pending school schedules)
 
 ## Interview Questions (8 questions)
 1. How often do you or your classmates borrow CCS lab equipment (such as HDMI cables, extension cords, projectors, or remotes) during classes or lab sessions?

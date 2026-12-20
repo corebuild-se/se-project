@@ -23,15 +23,7 @@ This document summarizes the process decision. The exact Week 3 planning artifac
 
 ## Sprint 1 Product Backlog
 
-| Epic | Product backlog item | Acceptance criteria | Owner | Initial points |
-| :--- | :--- | :--- | :--- | :--- |
-| Equipment catalog | Display lab equipment and availability status | Equipment name, category, and status are visible; users can distinguish Available and Borrowed items; no real personal data is shown | TBD - GitHub issue | 3 |
-| Borrow workflow | Record an equipment borrowing transaction | A borrow action records the item, borrower, borrow date, and status; duplicate active borrows for the same item are prevented | TBD - GitHub issue | 5 |
-| Return workflow | Mark borrowed equipment as returned | A return action updates the item's status and return date; an already-returned item cannot be returned twice | TBD - GitHub issue | 3 |
-| Privacy | Protect personal data in the public repository | The demo uses dummy records only; names and student numbers are masked or excluded; no secrets or `.env` values are committed | TBD - GitHub issue | 2 |
-| Sprint evidence | Demonstrate Sprint 1 monitoring | The project board shows backlog, active work, review, and done states; assignments and progress updates are attributable to the active members | Samuel Angelo Arnaiz | 2 |
-
-**Estimation rationale:** 3 points represents a focused catalog or return view, 5 points represents the more complex borrow workflow with validation, and 2 points represents a small documentation or privacy-hardening task. Estimates use relative complexity and remain adjustable during backlog refinement.
+The backlog is split into 15 GitHub issues, #12 through #26. The current item names, acceptance criteria, and final estimates are maintained in [ESTIMATES.md](ESTIMATES.md) and the corresponding GitHub issues. The four-item Sprint 1 commitment and owners are listed in [SPRINT1.md](SPRINT1.md).
 
 ### Sprint 1 Scope
 
@@ -92,7 +84,7 @@ The Scrum Master will review the GitHub project board at each checkpoint. A task
 | :--- | :--- | :--- | :--- |
 | Privacy exposure of borrower personal data (RA 10173) | Samuel Angelo Arnaiz | Open | Review public files for names, student numbers, secrets, and `.env` files at each checkpoint |
 | Slow data entry causing lab assistants to abandon the app | Charles Castillo | Open | Verify dropdown and one-click return workflows during the Sprint 1 review |
-| Data loss on free-tier hosting | TBD - GitHub issue | Open | Confirm persistent storage and weekly backup evidence before the demo |
+| Data loss on free-tier hosting | Charles Castillo | Open | Confirm persistent storage and weekly backup evidence before the demo |
 
 **Sprint risk review rule:** The owner checks the risk at least once per progress checkpoint. Open risks remain visible until evidence confirms that the mitigation has been implemented and reviewed.
 

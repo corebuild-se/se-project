@@ -1,6 +1,6 @@
 # Estimates
 
-Reference item: Display item name and category was established at 2 points for planning poker. The two-member final vote revised this item to 3 points based on the catalog presentation requirements.
+Reference item: #12 Display item name and category = 2 points. In the December 20, 2026 planning-poker vote, Castillo and Arnaiz both voted 2, so the final estimate remains 2.
 
 ## Estimation Scale
 
@@ -13,11 +13,11 @@ This team uses relative complexity estimates rather than hours:
 
 ## Planning Poker Results
 
-The current values preserve the estimates in `PROCESS.md` while splitting work into GitHub-sized backlog issues.
+Current estimates follow the team decisions recorded below. GitHub issue estimates #23, #24, and #26 were updated to match the latest vote revision; confirm board values separately when board access is available.
 
 | Issue | Epic | Backlog issue | Acceptance criteria | Estimate | Initial status |
 | :--- | :--- | :--- | :--- | ---: | :--- |
-| #12 | Equipment catalog | Display item name and category | Name and category are visible in the catalog | 3 | To Do |
+| #12 | Equipment catalog | Display item name and category | Name and category are visible in the catalog | 2 | To Do |
 | #13 | Equipment catalog | Show Available/Borrowed status | Users can distinguish Available and Borrowed items | 5 | To Do |
 | #14 | Equipment catalog | Use controlled item naming | Equipment uses consistent names in catalog and selection controls | 5 | To Do |
 | #15 | Borrow workflow | Record item and borrower | The selected item and borrower are saved | 5 | To Do |
@@ -27,11 +27,11 @@ The current values preserve the estimates in `PROCESS.md` while splitting work i
 | #19 | Return workflow | Mark item as returned | The item status changes to Available | 3 | To Do |
 | #20 | Return workflow | Record return date | The return date is stored | 5 | To Do |
 | #21 | Return workflow | Prevent duplicate returns | An already-returned record cannot be returned twice | 5 | To Do |
-| #22 | Privacy and data protection | Protect public personal data | No real names, student numbers, secrets, or `.env` values are committed | 5 | To Do |
-| #23 | Privacy and data protection | Verify persistent storage | Storage survives restarts and backup evidence is documented | 5 | To Do |
-| #24 | Sprint evidence | Demonstrate backlog and board monitoring | Board shows backlog, active, review, and done states with assignments | 5 | To Do |
-| #25 | Sprint evidence | Verify Sprint 1 acceptance evidence | Acceptance criteria and implementation evidence are linked and reviewed | 5 | To Do |
-| #26 | Sprint evidence | Record Sprint review and retrospective | Review outcomes and improvement actions are recorded | 5 | To Do |
+| #22 | Equipment catalog | Browse equipment without exposing borrower details | Equipment details are visible while borrower names and student numbers remain hidden | 5 | To Do |
+| #23 | Borrow workflow | View the current status of a borrow | Active and returned records show their current status | 2 | To Do |
+| #24 | Equipment catalog | Search the equipment catalog by name | Matching equipment shows category and availability; no matches are clear | 3 | To Do |
+| #25 | Equipment catalog | Filter equipment by category and availability | Visible equipment matches the selected category and availability filters | 5 | To Do |
+| #26 | Return workflow | View return details for borrowed equipment | Returned records show the return date and current availability | 2 | To Do |
 
 ## Epic Structure
 
@@ -43,11 +43,11 @@ The current values preserve the estimates in `PROCESS.md` while splitting work i
 
 ## Planning poker discussions
 
-The interim verdict was recorded by Charles Castillo and Samuel Angelo Arnaiz. The table uses the higher score when both members differed, unless the item was unresolved.
+The final verdict was recorded by Charles Castillo and Samuel Angelo Arnaiz on December 20, 2026. When their votes differed, the higher score was used. Both members voted 2 for reference item #12.
 
 | Item | Castillo | Arnaiz | Final | What the discussion uncovered |
 |------|--------:|-------:|------:|-------------------------------|
-| Display item name and category | 2 | 3 | 3 | The item exceeds the reference view and includes the catalog presentation expectation. |
+| Display item name and category | 2 | 2 | 2 | Both members agreed on the 2-point reference estimate. |
 | Show Available/Borrowed status | 1 | 5 | 5 | Arnaiz's higher score is retained because status rendering and distinction need clear logic and verification. |
 | Use controlled item naming | 3 | 5 | 5 | The higher score reflects consistency rules across catalog and selection controls. |
 | Record item and borrower | 5 | 2 | 5 | Castillo's higher score is retained because the workflow connects item selection, borrower data, validation, and saving. |
@@ -57,17 +57,17 @@ The interim verdict was recorded by Charles Castillo and Samuel Angelo Arnaiz. T
 | Mark item as returned | 1 | 3 | 3 | Arnaiz's higher score is retained for the status transition and verification. |
 | Record return date | 2 | 5 | 5 | The higher score reflects date storage, update behavior, and testing. |
 | Prevent duplicate returns | 5 | 3 | 5 | The higher score reflects duplicate-state validation and rejection. |
-| Protect public personal data | 5 | 5 | 5 | Both members agree that privacy review spans repository and issue evidence. |
-| Verify persistent storage | 5 | 3 | 5 | The higher score reflects hosting configuration, restart behavior, and backup evidence. |
-| Demonstrate backlog and board monitoring | 3 | 5 | 5 | The higher score reflects board setup, status updates, and evidence maintenance. |
-| Verify Sprint 1 acceptance evidence | 5 | 5 | 5 | Both members agree this is a repeated review and verification task. |
-| Record Sprint review and retrospective | 5 | 5 | 5 | Both members agree this is a moderate documentation and evidence task. |
+| Browse equipment without exposing borrower details | 5 | 5 | 5 | Both members voted 5 after reconsidering the privacy-safe catalog behavior. |
+| View the current status of a borrow | 2 | 2 | 2 | The second vote confirmed the smaller status-view scope; GitHub issue #23 now matches the final estimate. |
+| Search the equipment catalog by name | 2 | 3 | 3 | Arnaiz's higher vote was retained; GitHub issue #24 now matches the final estimate. |
+| Filter equipment by category and availability | 5 | 2 | 5 | Castillo's higher vote was retained; the current issue estimate is 5. |
+| View return details for borrowed equipment | 2 | 2 | 2 | Both members voted 2; GitHub issue #26 now matches the final estimate. |
 
 ## Final estimate summary
 
 | Item | Final estimate | Decision basis |
 |------|---------------:|----------------|
-| Display item name and category | 3 | Castillo and Arnaiz agreed on the catalog presentation requirement. |
+| Display item name and category | 2 | Both members voted 2 for the reference item on December 20, 2026. |
 | Show Available/Borrowed status | 5 | Arnaiz's higher score was retained because status logic and verification add complexity. |
 | Use controlled item naming | 5 | The higher score was retained for consistency across the catalog and controls. |
 | Record item and borrower | 5 | Castillo's higher score was retained because the workflow adds validation and saving. |
@@ -77,48 +77,41 @@ The interim verdict was recorded by Charles Castillo and Samuel Angelo Arnaiz. T
 | Mark item as returned | 3 | Arnaiz's higher score was retained for the status transition and testing. |
 | Record return date | 5 | Arnaiz's higher score was retained for date storage and update behavior. |
 | Prevent duplicate returns | 5 | Castillo's higher score was retained for duplicate-state validation. |
-| Protect public personal data | 5 | Both members agreed on the repository and issue review scope. |
-| Verify persistent storage | 5 | Castillo's higher score was retained for hosting, restart, and backup evidence. |
-| Demonstrate backlog and board monitoring | 5 | Arnaiz's higher score was retained for setup and evidence maintenance. |
-| Verify Sprint 1 acceptance evidence | 5 | Both members agreed on 5 points. |
-| Record Sprint review and retrospective | 5 | Both members agreed on 5 points. |
+| Browse equipment without exposing borrower details | 5 | Current estimate recorded in GitHub issue #22; individual votes are not documented. |
+| View the current status of a borrow | 2 | Second vote was 2 from both members; GitHub issue #23 now matches. |
+| Search the equipment catalog by name | 3 | Final estimate follows the higher vote (2, 3); GitHub issue #24 now matches. |
+| Filter equipment by category and availability | 5 | Final estimate follows the higher vote (5, 2), matching GitHub issue #25. |
+| View return details for borrowed equipment | 2 | Both members voted 2; GitHub issue #26 now matches. |
 
-## AI comparison
+## AI Comparison
 
-| Item | Team | External | Who is closer, and why? |
-|------|------|---------:|-------------------------|
-| Display item name and category | 3 | 2 | The team is closer because the 2-point reference is a baseline, while the final catalog presentation requirement received 3 points. |
-| Show Available/Borrowed status | 5 | 2 | The team is closer because status rendering and verification add meaningful logic. |
-| Use controlled item naming | 5 | 2 | The team is closer because consistency must apply across the catalog and selection controls. |
-| Record item and borrower | 5 | 3 | The team is closer because the workflow adds item-borrower validation and saving. |
-| Record borrow date and status | 3 | 2 | The team and external estimate are close, but the team retained 3 because both date and status fields require update behavior. |
-| Prevent duplicate active borrows | 5 | 3 | The team is closer because duplicate validation needs state checks and clear error handling. |
-| Provide fast dropdown entry | 3 | 2 | The team is slightly more cautious because usability and controlled selection require implementation and testing. |
-| Mark item as returned | 3 | 2 | The team is closer because the status transition and verification need testing. |
-| Record return date | 5 | 2 | The team is closer because the date update affects the borrow record and item availability. |
-| Prevent duplicate returns | 5 | 3 | The team is closer because duplicate-state validation and rejection add complexity. |
-| Protect public personal data | 5 | 2 | The team is closer because repository-wide privacy verification covers files and issue evidence. |
-| Verify persistent storage | 5 | 3 | The team is closer because hosting configuration and restart or backup evidence can require work. |
-| Demonstrate backlog and board monitoring | 5 | 2 | The team is closer because board setup and evidence maintenance require repeated verification. |
-| Verify Sprint 1 acceptance evidence | 5 | 2 | The team is closer because acceptance evidence must be linked and reviewed. |
-| Record Sprint review and retrospective | 5 | 2 | The team is closer because review outcomes and improvement actions require preparation and evidence. |
+This table compares the final team estimates with the earlier GitHub Copilot estimate pass for the same eight backlog items. The AI pass used the item titles and acceptance criteria plus the 2-point reference item, without the team vote values. The three largest gaps are explained below.
 
-## Three biggest Team vs. AI estimate gaps
+| Item | Team final | AI (GitHub Copilot) | Who is closer, and why? |
+|------|-----------:|--------------------:|-------------------------|
+| #12 Display item name and category (reference) | 2 | 2 | Tie: the team and AI use the same 2-point reference item. |
+| #13 Show Available/Borrowed status | 5 | 2 | Team: the status distinction affects availability decisions and needs consistent state behavior and verification. |
+| #14 Use controlled item naming | 5 | 2 | Team: consistent names must be enforced across the catalog and selection controls. |
+| #15 Record item and borrower | 5 | 3 | Team: saving the borrow links item and borrower data and requires validation. |
+| #16 Record borrow date and status | 3 | 2 | Team: the story updates both date and active-status fields. |
+| #17 Prevent duplicate active borrows | 5 | 3 | Team: duplicate detection needs a state check and clear rejection behavior. |
+| #18 Provide fast dropdown entry | 3 | 2 | Team: the acceptance criteria include quick entry within the borrow workflow. |
+| #19 Mark item as returned | 3 | 2 | Team: return changes the item status and needs verification. |
 
-1. **Record return date:** Team 5 vs. AI 2. The team is closer because it requires a durable transaction update and verification against item availability, not just a simple date field.
-2. **Protect public personal data:** Team 5 vs. AI 2. The team is closer because privacy work spans every public file and issue, with repeated review and data-protection evidence.
-3. **Demonstrate backlog and board monitoring:** Team 5 vs. AI 2. The team is closer because the task requires a public board state model, dated Sprint fields, assignments, and blocker evidence, not only a short documentation update.
+### Three estimate gaps
 
-The team also retained higher estimates for several other validation and evidence items, but these three gaps most clearly show that implementation and verification scope differs from the AI's smaller feature-based estimates.
+1. **#13, status: team 5 vs AI 2.** The AI estimate treats status as a small display change. The team estimate better fits the required distinction between Available and Borrowed and the need to keep it consistent with borrow state.
+2. **#14, controlled naming: team 5 vs AI 2.** The AI estimate assumes a simple list of names. The team estimate accounts for enforcing consistent names in both the catalog and selection controls.
+3. **#15, record item and borrower: team 5 vs AI 3.** The AI estimate gives less weight to the relationship between the selected item and borrower. The team estimate includes validation and saving the connected borrow record.
 
 ## Estimate Rationale
 
-- Displaying catalog information and status received 3 or 5 points because the team compared them against the reference and found additional presentation or state logic.
+- Catalog display (#12) is the 2-point reference item; status and controlled item naming (#13 and #14) are 5 points because they add state and consistency rules.
 - Borrow recording items 4 and 5 are both estimated at 5 and 3 points respectively, based on data relationships and field-update complexity.
 - Duplicate-borrow validation remains 5 points because it requires state checking and clear rejection behavior.
-- Public-data privacy remains 5 points because it requires repeated repository and issue review.
-- Persistent-storage verification remains 5 points because hosting configuration and restart or backup evidence add uncertainty.
-- Sprint monitoring and evidence tasks remain 5 points because they require board setup, verification, and review evidence.
+- Privacy-safe catalog browsing (#22) is estimated at 5 points in the current issue.
+- Final estimates are #23 = 2, #24 = 3, #25 = 5, and #26 = 2. GitHub issues #23, #24, and #26 have been updated to match.
+- Search and filter stories (#24 and #25) include empty-result or combined-filter behavior in addition to displaying catalog data.
 
 ## Team Ownership
 

@@ -4,7 +4,7 @@
 - **Section:** 9413-AY226
 - **Repository:** https://github.com/corebuild-se/se-project
 - **Project Board:** https://github.com/orgs/corebuild-se/projects/1
-- **Documents:** [Charter](CHARTER.md) | [Team Roster](TEAM.md) | [Process](PROCESS.md) | [Estimates](ESTIMATES.md) | [Risks](RISKS.md) | [Sprint 1](SPRINT1.md) | [User Interviews](INTERVIEW.md) | [Estimate Review Log](AI_LOG.md)
+- **Documents:** [Charter](CHARTER.md) | [Team Roster](TEAM.md) | [Process](PROCESS.md) | [Estimates](ESTIMATES.md) | [Risks](RISKS.md) | [Sprint 1](SPRINT1.md) | [User Interviews](INTERVIEW.md)
 
 ## Project Charter
 
@@ -59,10 +59,7 @@ Deliver a usable first increment covering the equipment catalog and the borrow/r
    The borrow-workflow estimate is least certain because item ownership, borrower consent, duplicate prevention, and the eventual authorization approach may change after interviews and implementation testing.
 
 2. **Which risk worries you most, and what will its owner do this sprint?**
-   Privacy exposure worries the team most. Samuel Angelo Arnaiz will review public files and issue content for real names, student numbers, secrets, and `.env` values at every Sprint 1 checkpoint.
+   Privacy exposure worries the team most. Samuel Angelo Arnaiz will review public files and issue content for real names, student numbers, secrets, and `.env` values at every Sprint 1 checkpoint. This matters because public issues and documentation can expose personal data even when the demo uses only dummy records.
 
 3. **If Sprint 1 falls behind, what will the team cut or change first?**
-   The team will cut later-sprint features and return to the catalog plus the core borrow and return workflows, preserving tested acceptance criteria before adding authorization, reporting, or hardware integrations.
-
-
-
+   The team will cut later-sprint features and return to the catalog plus the core borrow and return workflows, preserving tested acceptance criteria before adding authorization, reporting, or hardware integrations. We will keep only work that fits the team capacity and protects the Sprint Goal.

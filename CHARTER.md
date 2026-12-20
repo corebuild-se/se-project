@@ -7,13 +7,15 @@
 
 ## Vision
 
-For CCS lab assistants and students who need a reliable way to share and track equipment, the CCS Lab Equipment Borrowing Tracker is a focused web application that shows availability and records borrow and return transactions quickly and accurately. Unlike the current paper logbook, it provides clear item status, controlled item names, and a simple digital workflow.
+For CCS lab assistants and students who need a reliable way to share and track equipment, the CCS Lab Equipment Borrowing Tracker is a web application that shows availability and records borrow and return transactions quickly and accurately, unlike the current paper logbook, which does not provide clear item status, controlled item names, or a digital workflow.
 
 ## Users
 
-- Main user: CCS lab assistants who need to lend, return, and monitor lab equipment.
-- Other users: BSCS students who need to see item availability and request a borrow.
-- Stakeholders: CCS instructors and the student project team who review privacy and operational behavior. (Stakeholder details may change as interviews are completed.)
+- Main user: CCS lab assistants who need to lend, return, and monitor lab equipment (to confirm).
+- Other users: BSCS students who need to see item availability and request a borrow (to confirm).
+- Stakeholders: CCS instructors and the student project team who review privacy and operational behavior (to confirm).
+
+No user interviews have been completed yet. These user groups and needs are current team assumptions to verify in interviews.
 
 ## Chosen Project
 
@@ -35,12 +37,12 @@ Deliver a usable first increment covering the equipment catalog and the borrow/r
 
 In scope:
 
-- Display equipment name, category, and availability status
-- Let authorized users record an item borrow with borrower, borrow date, and status
-- Prevent duplicate active borrows for the same item
-- Mark borrowed equipment as returned and record the return date
-- Prevent duplicate returns
-- Use controlled item names and dropdown selection
+- Display equipment name, category, and availability status (to confirm)
+- Let authorized users record an item borrow with borrower, borrow date, and status (to confirm)
+- Prevent duplicate active borrows for the same item (to confirm)
+- Mark borrowed equipment as returned and record the return date (to confirm)
+- Prevent duplicate returns (to confirm)
+- Use controlled item names and dropdown selection (to confirm)
 - Protect public personal data by using dummy records and excluding secrets
 - Demonstrate Sprint 1 board monitoring and review evidence
 
@@ -56,7 +58,7 @@ Out of scope for now:
 ## Constraints
 
 - Deadline: Sprint 1 ends December 31, 2026
-- Active planning team: Charles Castillo and Samuel Angelo Arnaiz. Josh Aron Kalambakal and Kyle Chris Zapanta have not communicated with the team yet; their roster and Sprint 1 roles will be updated when communication is established.
+- Team: Two active members, Charles Castillo and Samuel Angelo Arnaiz, can each make up to 6 hours per day available, subject to school schedules, classes, exams, and school events. Josh Aron Kalambakal and Kyle Chris Zapanta have not communicated with the team yet; their roles and availability remain unconfirmed.
 - Tools: GitHub Issues and Projects, Markdown, and a web application stack selected during implementation
 - Privacy: The public demo must use dummy records and must not commit real names, student numbers, passwords, tokens, or `.env` values
 - Cadence: Two-week sprints with weekday status checks
@@ -88,7 +90,6 @@ Josh Aron Kalambakal and Kyle Chris Zapanta remain on the team roster. Their rol
 - [ ] Explicit permission is obtained before collecting or displaying real names
 - [ ] No passwords, tokens, private data, student numbers, or `.env` values are in the repository
 - [ ] README or related documentation is updated if the implementation changes
-- [ ] Required AI estimate review is recorded in `AI_LOG.md`
 
 ## Planning Documents
 
@@ -98,7 +99,6 @@ Josh Aron Kalambakal and Kyle Chris Zapanta remain on the team roster. Their rol
 - [Risk register](RISKS.md)
 - [Sprint 1 plan](SPRINT1.md)
 - [Interview evidence](INTERVIEW.md)
-- [Estimate review log](AI_LOG.md)
 
 ## Team Reflection
 

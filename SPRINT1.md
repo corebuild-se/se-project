@@ -6,22 +6,22 @@ Sprint Goal: By the end of Sprint 1, a CCS lab assistant or student can view equ
 
 ## Capacity notes
 
-- Sprint 1 is intentionally limited to a small, 16-point slice because only two of the four team members are currently active.
-- Charles Castillo: Product Owner priorities and lab coordination; allow time for stakeholder decisions and reviews.
-- Samuel Angelo Arnaiz: Scrum Master monitoring, board updates, and privacy reviews.
-- Josh Aron Kalambakal: No communication was made before Sprint 1 planning; capacity and assignments remain pending.
-- Kyle Chris Zapanta: No communication was made before Sprint 1 planning; capacity and assignments remain pending.
+- Sprint 1 is intentionally limited to a small, 15-point slice because only two of the four team members are currently active.
+- Charles Castillo: Product Owner priorities and lab coordination reduce feature capacity. Charles can make up to 6 hours per day available, subject to school schedules, classes, exams, and school events.
+- Samuel Angelo Arnaiz: Scrum Master monitoring, board updates, and privacy reviews reduce feature capacity. Samuel can make up to 6 hours per day available, subject to school schedules, classes, exams, and school events.
+- Josh Aron Kalambakal: No communication was made before Sprint 1 planning; availability, capacity, and assignments remain unconfirmed.
+- Kyle Chris Zapanta: No communication was made before Sprint 1 planning; availability, capacity, and assignments remain unconfirmed.
 
 ## Items
 
 | Issue | Item | Points | Owner |
 |-------|------|-------:|-------|
-| #12 | Display item name and category | 3 | Charles Castillo |
+| #12 | Display item name and category | 2 | Charles Castillo |
 | #13 | Show Available/Borrowed status | 5 | Samuel Angelo Arnaiz |
 | #15 | Record item and borrower | 5 | Charles Castillo |
 | #19 | Mark item as returned | 3 | Samuel Angelo Arnaiz |
 
-**Total points:** 16 (Charles: 8; Samuel: 8)
+**Total points:** 15 (Charles: 7; Samuel: 8)
 
 ## Risks to watch this sprint
 
@@ -56,12 +56,12 @@ Sprint 1 commits only to the four issues below, a small vertical slice for viewi
 
 ### Sprint 1 commitment
 
-- #12 Display item name and category (3 points)
+- #12 Display item name and category (2 points)
 - #13 Show Available/Borrowed status (5 points)
 - #15 Record item and borrower (5 points)
 - #19 Mark item as returned (3 points)
 
-**Total:** 16 points (Charles: 8; Samuel: 8)
+**Total:** 15 points (Charles: 7; Samuel: 8)
 
 ### Deferred to a later sprint
 
@@ -71,11 +71,11 @@ Sprint 1 commits only to the four issues below, a small vertical slice for viewi
 - #18 Provide fast dropdown entry
 - #20 Record return date
 - #21 Prevent duplicate returns
-- #22 Protect public personal data (its issue is deferred; privacy safeguards remain mandatory)
-- #23 Verify persistent storage
-- #24 Demonstrate backlog and board monitoring
-- #25 Verify Sprint 1 acceptance evidence
-- #26 Record Sprint review and retrospective
+- #22 Browse equipment without exposing borrower details (privacy safeguards remain mandatory)
+- #23 View the current status of a borrow
+- #24 Search the equipment catalog by name
+- #25 Filter equipment by category and availability
+- #26 View return details for borrowed equipment
 
 ## Definition of Done
 
