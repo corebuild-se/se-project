@@ -15,23 +15,23 @@ This team uses relative complexity estimates rather than hours:
 
 The current values preserve the estimates in `PROCESS.md` while splitting work into GitHub-sized backlog issues.
 
-| Epic | Backlog issue | Acceptance criteria | Estimate | Initial status |
-| :--- | :--- | :--- | ---: | :--- |
-| Equipment catalog | Display item name and category | Name and category are visible in the catalog | 3 | To Do |
-| Equipment catalog | Show Available/Borrowed status | Users can distinguish Available and Borrowed items | 5 | To Do |
-| Equipment catalog | Use controlled item naming | Equipment uses consistent names in catalog and selection controls | 5 | To Do |
-| Borrow workflow | Record item and borrower | The selected item and borrower are saved | 5 | To Do |
-| Borrow workflow | Record borrow date and status | Borrow date and active status are saved | 3 | To Do |
-| Borrow workflow | Prevent duplicate active borrows | A second active borrow for the same item is rejected | 5 | To Do |
-| Borrow workflow | Provide fast dropdown entry | The borrow form uses dropdown selection and is quick to use | 3 | To Do |
-| Return workflow | Mark item as returned | The item status changes to available | 3 | To Do |
-| Return workflow | Record return date | The return date is stored | 5 | To Do |
-| Return workflow | Prevent duplicate returns | An already-returned record cannot be returned twice | 5 | To Do |
-| Privacy and data protection | Protect public personal data | No real names, student numbers, secrets, or `.env` values are committed | 5 | To Do |
-| Privacy and data protection | Verify persistent storage | Storage survives restarts and backup evidence is documented | 5 | To Do |
-| Sprint evidence | Demonstrate backlog and board monitoring | Board shows backlog, active, review, and done states with assignments | 5 | To Do |
-| Sprint evidence | Verify Sprint 1 acceptance evidence | Acceptance criteria and implementation evidence are linked and reviewed | 5 | To Do |
-| Sprint evidence | Record Sprint review and retrospective | Review outcomes and improvement actions are recorded | 5 | To Do |
+| Issue | Epic | Backlog issue | Acceptance criteria | Estimate | Initial status |
+| :--- | :--- | :--- | :--- | ---: | :--- |
+| #12 | Equipment catalog | Display item name and category | Name and category are visible in the catalog | 3 | To Do |
+| #13 | Equipment catalog | Show Available/Borrowed status | Users can distinguish Available and Borrowed items | 5 | To Do |
+| #14 | Equipment catalog | Use controlled item naming | Equipment uses consistent names in catalog and selection controls | 5 | To Do |
+| #15 | Borrow workflow | Record item and borrower | The selected item and borrower are saved | 5 | To Do |
+| #16 | Borrow workflow | Record borrow date and status | Borrow date and active status are saved | 3 | To Do |
+| #17 | Borrow workflow | Prevent duplicate active borrows | A second active borrow for the same item is rejected | 5 | To Do |
+| #18 | Borrow workflow | Provide fast dropdown entry | The borrow form uses dropdown selection and is quick to use | 3 | To Do |
+| #19 | Return workflow | Mark item as returned | The item status changes to Available | 3 | To Do |
+| #20 | Return workflow | Record return date | The return date is stored | 5 | To Do |
+| #21 | Return workflow | Prevent duplicate returns | An already-returned record cannot be returned twice | 5 | To Do |
+| #22 | Privacy and data protection | Protect public personal data | No real names, student numbers, secrets, or `.env` values are committed | 5 | To Do |
+| #23 | Privacy and data protection | Verify persistent storage | Storage survives restarts and backup evidence is documented | 5 | To Do |
+| #24 | Sprint evidence | Demonstrate backlog and board monitoring | Board shows backlog, active, review, and done states with assignments | 5 | To Do |
+| #25 | Sprint evidence | Verify Sprint 1 acceptance evidence | Acceptance criteria and implementation evidence are linked and reviewed | 5 | To Do |
+| #26 | Sprint evidence | Record Sprint review and retrospective | Review outcomes and improvement actions are recorded | 5 | To Do |
 
 ## Epic Structure
 
