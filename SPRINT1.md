@@ -6,6 +6,7 @@ Sprint Goal: By the end of Sprint 1, a CCS lab assistant or student can view equ
 
 ## Capacity notes
 
+- Sprint 1 is intentionally limited to a small, 16-point slice because only two of the four team members are currently active.
 - Charles Castillo: Product Owner priorities and lab coordination; allow time for stakeholder decisions and reviews.
 - Samuel Angelo Arnaiz: Scrum Master monitoring, board updates, and privacy reviews.
 - Josh Aron Kalambakal: No communication was made before Sprint 1 planning; capacity and assignments remain pending.
@@ -17,21 +18,10 @@ Sprint Goal: By the end of Sprint 1, a CCS lab assistant or student can view equ
 |-------|------|-------:|-------|
 | #12 | Display item name and category | 3 | Charles Castillo |
 | #13 | Show Available/Borrowed status | 5 | Samuel Angelo Arnaiz |
-| #14 | Use controlled item naming | 5 | Charles Castillo |
 | #15 | Record item and borrower | 5 | Charles Castillo |
-| #16 | Record borrow date and status | 3 | Samuel Angelo Arnaiz |
-| #17 | Prevent duplicate active borrows | 5 | Charles Castillo |
-| #18 | Provide fast dropdown entry | 3 | Samuel Angelo Arnaiz |
 | #19 | Mark item as returned | 3 | Samuel Angelo Arnaiz |
-| #20 | Record return date | 5 | Charles Castillo |
-| #21 | Prevent duplicate returns | 5 | Charles Castillo |
-| #22 | Protect public personal data | 5 | Samuel Angelo Arnaiz |
-| #23 | Verify persistent storage | 5 | Charles Castillo |
-| #24 | Demonstrate backlog and board monitoring | 5 | Samuel Angelo Arnaiz |
-| #25 | Verify Sprint 1 acceptance evidence | 5 | Charles Castillo |
-| #26 | Record Sprint review and retrospective | 5 | Charles Castillo |
 
-**Total points:** 67
+**Total points:** 16 (Charles: 8; Samuel: 8)
 
 ## Risks to watch this sprint
 
@@ -48,15 +38,13 @@ Sprint Goal: By the end of Sprint 1, a CCS lab assistant or student can view equ
 Included:
 
 - Display equipment name, category, and availability status
-- Record an equipment borrow with item, borrower, borrow date, and status
-- Prevent duplicate active borrows
-- Mark equipment as returned and record the return date
-- Prevent duplicate returns
-- Protect private or real personal data
-- Demonstrate board monitoring and Sprint evidence
+- Record the selected item and borrower
+- Mark a borrowed item as returned and make it available again
+- Use dummy data only; never commit real names, student numbers, credentials, or other private data
 
 Excluded:
 
+- The 11 deferred stories listed below
 - Barcode or QR hardware integration
 - Penalties or overdue payments
 - Login or full authorization implementation
@@ -64,37 +52,30 @@ Excluded:
 
 ## Sprint Backlog
 
-The backlog is split into 15 issues under five epics. The detailed estimate and acceptance list is in `ESTIMATES.md`.
+Sprint 1 commits only to the four issues below, a small vertical slice for viewing availability, recording a borrow, and marking it returned. The detailed estimates and acceptance criteria for all stories remain in `ESTIMATES.md`.
 
-### Epic 1: Equipment catalog
+### Sprint 1 commitment
 
-- Display item name and category
-- Show Available/Borrowed status
-- Use controlled item naming
+- #12 Display item name and category (3 points)
+- #13 Show Available/Borrowed status (5 points)
+- #15 Record item and borrower (5 points)
+- #19 Mark item as returned (3 points)
 
-### Epic 2: Borrow workflow
+**Total:** 16 points (Charles: 8; Samuel: 8)
 
-- Record item and borrower
-- Record borrow date and status
-- Prevent duplicate active borrows
-- Provide fast dropdown entry
+### Deferred to a later sprint
 
-### Epic 3: Return workflow
-
-- Mark item as returned
-- Record return date
-- Prevent duplicate returns
-
-### Epic 4: Privacy and data protection
-
-- Protect public personal data
-- Verify persistent storage
-
-### Epic 5: Sprint evidence and monitoring
-
-- Demonstrate backlog and board monitoring
-- Verify Sprint 1 acceptance evidence
-- Record the Sprint review and retrospective
+- #14 Use controlled item naming
+- #16 Record borrow date and status
+- #17 Prevent duplicate active borrows
+- #18 Provide fast dropdown entry
+- #20 Record return date
+- #21 Prevent duplicate returns
+- #22 Protect public personal data (its issue is deferred; privacy safeguards remain mandatory)
+- #23 Verify persistent storage
+- #24 Demonstrate backlog and board monitoring
+- #25 Verify Sprint 1 acceptance evidence
+- #26 Record Sprint review and retrospective
 
 ## Definition of Done
 
@@ -143,4 +124,4 @@ Samuel Angelo Arnaiz will:
 
 ## Sprint Completion Rule
 
-Sprint 1 is complete only after the catalog and core borrow/return actions work end to end with dummy data and the work is reviewed and recorded on the public project board.
+Sprint 1 is complete when the four committed stories provide the agreed catalog, borrow-recording, and return slice using dummy data, the work is reviewed, and the committed issues are recorded on the public project board. Privacy safeguards apply throughout, even though issue #22 is deferred. Duplicate-borrow prevention, return-date recording, and the other deferred acceptance criteria are not promised in this sprint.
