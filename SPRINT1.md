@@ -13,22 +13,25 @@ Sprint Goal: By the end of Sprint 1, a CCS lab assistant or student can view equ
 
 ## Items
 
-| Item | Points | Owner |
-|------|--------|-------|
-| Display item name and category | 3 | Charles Castillo |
-| Show Available/Borrowed status | 5 | Samuel Angelo Arnaiz |
-| Use controlled item naming | 5 | Charles Castillo |
-| Record item and borrower | 5 | Charles Castillo |
-| Record borrow date and status | 3 | Samuel Angelo Arnaiz |
-| Prevent duplicate active borrows | 5 | Charles Castillo |
-| Provide fast dropdown entry | 3 | Samuel Angelo Arnaiz |
-| Mark item as returned | 3 | Samuel Angelo Arnaiz |
-| Record return date | 5 | Charles Castillo |
-| Prevent duplicate returns | 5 | Charles Castillo |
-| Protect public personal data | 5 | Samuel Angelo Arnaiz |
-| Verify persistent storage | 5 | Charles Castillo |
+| Issue | Item | Points | Owner |
+|-------|------|-------:|-------|
+| #12 | Display item name and category | 3 | Charles Castillo |
+| #13 | Show Available/Borrowed status | 5 | Samuel Angelo Arnaiz |
+| #14 | Use controlled item naming | 5 | Charles Castillo |
+| #15 | Record item and borrower | 5 | Charles Castillo |
+| #16 | Record borrow date and status | 3 | Samuel Angelo Arnaiz |
+| #17 | Prevent duplicate active borrows | 5 | Charles Castillo |
+| #18 | Provide fast dropdown entry | 3 | Samuel Angelo Arnaiz |
+| #19 | Mark item as returned | 3 | Samuel Angelo Arnaiz |
+| #20 | Record return date | 5 | Charles Castillo |
+| #21 | Prevent duplicate returns | 5 | Charles Castillo |
+| #22 | Protect public personal data | 5 | Samuel Angelo Arnaiz |
+| #23 | Verify persistent storage | 5 | Charles Castillo |
+| #24 | Demonstrate backlog and board monitoring | 5 | Samuel Angelo Arnaiz |
+| #25 | Verify Sprint 1 acceptance evidence | 5 | Charles Castillo |
+| #26 | Record Sprint review and retrospective | 5 | Charles Castillo |
 
-**Total points:** 52
+**Total points:** 67
 
 ## Risks to watch this sprint
 

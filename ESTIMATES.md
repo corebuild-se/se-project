@@ -103,11 +103,13 @@ The interim verdict was recorded by Charles Castillo and Samuel Angelo Arnaiz. T
 | Verify Sprint 1 acceptance evidence | 5 | 2 | The team is closer because acceptance evidence must be linked and reviewed. |
 | Record Sprint review and retrospective | 5 | 2 | The team is closer because review outcomes and improvement actions require preparation and evidence. |
 
-## Highest-risk estimates
+## Three biggest Team vs. AI estimate gaps
 
-1. **Record item and borrower:** Retained at 5 points because it combines item selection, borrower data, validation, saving, and testing.
-2. **Record return date:** Retained at 5 points because the date update must remain consistent with the borrow record and item availability.
-3. **Persistent storage:** Retained at 5 points until hosting behavior and restart or backup evidence confirm storage survives deployment.
+1. **Record return date:** Team 5 vs. AI 2. The team is closer because it requires a durable transaction update and verification against item availability, not just a simple date field.
+2. **Protect public personal data:** Team 5 vs. AI 2. The team is closer because privacy work spans every public file and issue, with repeated review and data-protection evidence.
+3. **Demonstrate backlog and board monitoring:** Team 5 vs. AI 2. The team is closer because the task requires a public board state model, dated Sprint fields, assignments, and blocker evidence, not only a short documentation update.
+
+The team also retained higher estimates for several other validation and evidence items, but these three gaps most clearly show that implementation and verification scope differs from the AI's smaller feature-based estimates.
 
 ## Estimate Rationale
 
