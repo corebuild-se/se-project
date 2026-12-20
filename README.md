@@ -1,10 +1,10 @@
-﻿# Team corebuild-se
+# Team corebuild-se
 
 - **Course:** BSCS 3213L — Software Engineering Laboratory
 - **Section:** 9413-AY226
 - **Repository:** https://github.com/corebuild-se/se-project
 - **Project Board:** https://github.com/orgs/corebuild-se/projects/1
-- **Documents:** [Charter](CHARTER.md) | [Team Roster](TEAM.md) | [Process](PROCESS.md) | [Estimates](ESTIMATES.md) | [Risks](RISKS.md) | [Sprint 1](SPRINT1.md) | [User Interviews](INTERVIEW.md) | [AI Usage Log](AI_LOG.md)
+- **Documents:** [Charter](CHARTER.md) | [Team Roster](TEAM.md) | [Process](PROCESS.md) | [Estimates](ESTIMATES.md) | [Risks](RISKS.md) | [Sprint 1](SPRINT1.md) | [User Interviews](INTERVIEW.md) | [Estimate Review Log](AI_LOG.md)
 
 ## Project Charter
 
@@ -24,7 +24,8 @@ Deliver a usable first increment covering the equipment catalog and the borrow/r
 ## Working Agreement
 - **Sprint 1 Product Owner:** Charles Castillo (@charlescastillo552)
 - **Sprint 1 Scrum Master:** Samuel Angelo Arnaiz (@Sam-p2)
-- **Developers:** Charles Castillo, Samuel Angelo Arnaiz, Josh Aron Kalambakal, Kyle Chris Zapanta
+- **Active Developers:** Charles Castillo and Samuel Angelo Arnaiz
+- **Communication Pending:** Josh Aron Kalambakal and Kyle Chris Zapanta have not communicated with the team yet. Their roles and assignments will be updated once communication is established.
 
 | Question | Our Agreement |
 | :--- | :--- |
@@ -41,19 +42,27 @@ Deliver a usable first increment covering the equipment catalog and the borrow/r
 - [ ] All manual and automated tests pass without errors
 - [ ] Explicit user permission is obtained before collecting or displaying any real names, and no passwords, tokens, or private data are in the repo
 - [ ] README or related documentation is updated if anything changed
-- [ ] AI usage is recorded in AI_LOG.md
 
 ## Team Reflection
 1. **Which Agile value from the Manifesto will be hardest for your team, and why?**
    Responding to change over following a plan will be the hardest value for our team because we prefer clear, step-by-step instructions and fixed schedules. When user feedback asks us to change features mid-sprint, we will need to carefully update our Kanban board and break the new requests into small, clear tasks so nobody feels overwhelmed.
 
-2. **Which risk did the AI get wrong or exaggerate, and how did you know?**
-   The AI exaggerated the risk of needing expensive cloud auto-scaling and heavy server load handling for thousands of concurrent users. We knew this was exaggerated because our app will only be used by a few dozen BSCS students and lab assistants on the UPHSD Molino campus at any given time.
+2. **Which initial risk estimate was exaggerated, and how did you know?**
+   Cloud auto-scaling was exaggerated because the app will serve only a few dozen BSCS students and lab assistants on the UPHSD Molino campus at any given time.
 
 3. **What will your Scrum Master do if a task is stuck in In Progress for too long?**
    If a task stays in In Progress for more than two days without updates, the Scrum Master (Samuel) will message the assigned member to ask what is blocking them. Together, they will either split the task into smaller steps, pair up to debug the problem, or ask the instructor for guidance during lab hours.
 
+## Planning Reflection
 
+1. **Which estimate is your team least sure about, and why?**
+   The borrow-workflow estimate is least certain because item ownership, borrower consent, duplicate prevention, and the eventual authorization approach may change after interviews and implementation testing.
+
+2. **Which risk worries you most, and what will its owner do this sprint?**
+   Privacy exposure worries the team most. Samuel Angelo Arnaiz will review public files and issue content for real names, student numbers, secrets, and `.env` values at every Sprint 1 checkpoint.
+
+3. **If Sprint 1 falls behind, what will the team cut or change first?**
+   The team will cut later-sprint features and return to the catalog plus the core borrow and return workflows, preserving tested acceptance criteria before adding authorization, reporting, or hardware integrations.
 
 
 

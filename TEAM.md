@@ -1,10 +1,11 @@
 ﻿# Team corebuild-se
-- Charles Castillo (@charlescastillo552) - Product Owner, Sprint 1
-- Samuel Angelo Arnaiz (@Sam-p2) - Scrum Master, Sprint 1
-- Josh Aron Kalambakal - Developer, Sprint 1
-- Kyle Chris Zapanta - Developer, Sprint 1
+- Charles Castillo (@charlescastillo552) - Active Product Owner, Developer, Sprint 1
+- Samuel Angelo Arnaiz (@Sam-p2) - Active Scrum Master, Developer, Sprint 1
 
+## Communication Status
 
+- Josh Aron Kalambakal - No communication was made before the interim two-member planning verdict. The roster and assignments will be updated when communication is established.
+- Kyle Chris Zapanta - No communication was made before the interim two-member planning verdict. The roster and assignments will be updated when communication is established.
 
 ## Sprint 1 Scrum Master Responsibilities
 

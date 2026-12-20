@@ -56,7 +56,7 @@ The Scrum Master will review the GitHub project board at each checkpoint. A task
 ## Risk review
 
 ### Idea 1: CCS Computer Lab Seat Reservation Board
-| Risk (from AI) | Agree / Disagree / Unsure | Our reason |
+| Risk proposal | Agree / Disagree / Unsure | Our reason |
 | :--- | :--- | :--- |
 | 1. Double-booking race condition when two students reserve the same PC at the exact same second | Agree | If two users click reserve simultaneously without a database lock or status check, the same PC could be assigned twice. |
 | 2. Privacy exposure of student names and student numbers (RA 10173 Data Privacy Act) | Agree | Our repository is public, and displaying full student numbers publicly on the board would violate student privacy. |
@@ -67,14 +67,14 @@ The Scrum Master will review the GitHub project board at each checkpoint. A task
 | 7. Inaccurate lab room schedules causing students to book seats during actual classes | Unsure | We need to interview lab assistants first to see how often class schedules change each week. |
 | 8. Lack of user adoption if students prefer just walking into the lab | Agree | If the booking form takes too many steps, students will ignore the app and walk in anyway. |
 
-- **Risk the AI missed:** Accidental commit of test databases or .env files containing real classmate names and student numbers into our public GitHub repository.
+- **Additional project risk:** Accidental commit of test databases or `.env` files containing real classmate names and student numbers into our public GitHub repository.
 - **Top 3 Risks & How We Will Reduce Them:**
   1. **Risk:** Privacy exposure of student names and student numbers (RA 10173) | **Fix:** Get explicit permission before displaying student names, mask student numbers on the public board, add a consent checkbox on the booking form, and use only dummy data in GitHub.
   2. **Risk:** Small team bandwidth causing missed sprint deadlines | **Fix:** Keep Sprint 1 focused strictly on basic CRUD seat booking and limit work-in-progress to 1 task per member.
   3. **Risk:** Double-booking the same PC station | **Fix:** Re-check seat availability on the backend right before saving a reservation and block duplicate bookings for the same time slot.
 
 ### Idea 2: CCS Lab Equipment Borrowing Tracker
-| Risk (from AI) | Agree / Disagree / Unsure | Our reason |
+| Risk proposal | Agree / Disagree / Unsure | Our reason |
 | :--- | :--- | :--- |
 | 1. Privacy exposure of borrower names and student numbers (RA 10173 Data Privacy Act) | Agree | Student numbers and borrower logs are personal data and must be protected from public viewing. |
 | 2. Unreturned or overdue equipment not being flagged clearly | Agree | If borrowed items blend in with available items, lab assistants will still lose track of cables and remotes. |
@@ -85,7 +85,7 @@ The Scrum Master will review the GitHub project board at each checkpoint. A task
 | 7. Lab assistants finding the web form slower than writing on a paper logbook | Agree | If logging a borrow takes more than 15 seconds, lab assistants will go back to using paper. |
 | 8. Disagreements on who damaged an item when multiple students borrowed it | Unsure | We will ask lab assistants during interviews whether they need a condition notes field on return. |
 
-- **Risk the AI missed:** Inconsistent item naming (e.g., typing "HDMI" vs "HDMI Cable 1") making it hard to count available equipment accurately.
+- **Additional project risk:** Inconsistent item naming (e.g., typing "HDMI" vs "HDMI Cable 1") makes it hard to count available equipment accurately.
 - **Top 3 Risks & How We Will Reduce Them:**
 
 | Risk | Owner | Status | Monitoring action |

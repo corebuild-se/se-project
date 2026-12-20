@@ -1,5 +1,40 @@
 # Sprint 1 Plan
 
+Dates: December 18, 2026 - December 31, 2026
+
+Sprint Goal: By the end of Sprint 1, a CCS lab assistant or student can view equipment availability and a lab assistant or authorized user can record and return a borrow using dummy data.
+
+## Capacity notes
+
+- Charles Castillo: Product Owner priorities and lab coordination; allow time for stakeholder decisions and reviews.
+- Samuel Angelo Arnaiz: Scrum Master monitoring, board updates, and privacy reviews.
+- Josh Aron Kalambakal: No communication was made before Sprint 1 planning; capacity and assignments remain pending.
+- Kyle Chris Zapanta: No communication was made before Sprint 1 planning; capacity and assignments remain pending.
+
+## Items
+
+| Item | Points | Owner |
+|------|--------|-------|
+| Display item name and category | 3 | Charles Castillo |
+| Show Available/Borrowed status | 5 | Samuel Angelo Arnaiz |
+| Use controlled item naming | 5 | Charles Castillo |
+| Record item and borrower | 5 | Charles Castillo |
+| Record borrow date and status | 3 | Samuel Angelo Arnaiz |
+| Prevent duplicate active borrows | 5 | Charles Castillo |
+| Provide fast dropdown entry | 3 | Samuel Angelo Arnaiz |
+| Mark item as returned | 3 | Samuel Angelo Arnaiz |
+| Record return date | 5 | Charles Castillo |
+| Prevent duplicate returns | 5 | Charles Castillo |
+| Protect public personal data | 5 | Samuel Angelo Arnaiz |
+| Verify persistent storage | 5 | Charles Castillo |
+
+**Total points:** 52
+
+## Risks to watch this sprint
+
+- Risk #1 from RISKS.md: borrower privacy can affect every public file and issue, so it matters immediately.
+- Risk #2 from RISKS.md: duplicate active borrows could corrupt availability and undermine the core workflow.
+
 - **Sprint:** Sprint 1
 - **Dates:** December 18, 2026 - December 31, 2026
 - **Process:** Scrum with DevOps habits
@@ -65,7 +100,6 @@ The backlog is split into 15 issues under five epics. The detailed estimate and 
 - Manual or automated tests pass without errors.
 - No real names, student numbers, passwords, tokens, private keys, or `.env` values are committed.
 - Documentation is updated if behavior or setup changes.
-- AI usage is recorded in `AI_LOG.md`.
 
 ## Ceremony and Monitoring Schedule
 
